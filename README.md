@@ -35,7 +35,7 @@ I'm a passionate Software Engineer who loves building scalable systems, automati
 ---
 
 ## 📌 Featured Projects
-🚀 Coming soon... (or you can list your best projects here)
+🚀 Coming soon... 
 
 ---
 
